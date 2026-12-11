@@ -219,10 +219,11 @@ Los permisos y validaciones ahora se aplican en la lógica, no solo en pantalla.
 
 ---
 
-## 11 de Diciembre de 2026 - Revisión integral de flujos, permisos y consistencia de interfaz
+## 11 de Diciembre de 2026 - Validación final de módulos, control de acceso y experiencia de usuario
 
-### Pruebas Funcionales y Control de Calidad
-- **Flujo de inicio de sesión y roles:** Se verificó el funcionamiento del nuevo diseño de `login.py` (opción de mostrar/ocultar contraseña) y se comprobó el correcto bloqueo tras tres intentos fallidos. Se validó que el rol `TRABAJADOR` tenga ocultas y bloqueadas las acciones exclusivas de administrador (`Usuarios`, `Reportes`, retiro de beneficiarios y compras).
-- **Revisión de formularios y calendarios:** Se probaron los selectores de fecha (`tkcalendar`) y el formato automático `DD/MM/AAAA` en Beneficiarios, Ingresos de alimentos, Raciones y Reportes, confirmando el rechazo de fechas inválidas y caracteres no permitidos.
-- **Navegación y desplazamiento en tablas:** Se revisó el funcionamiento de las barras verticales, horizontales y el desplazamiento con rueda del ratón en todas las vistas principales, verificando la correcta visualización de las alertas de vencimiento en el panel principal.
-- **Consistencia de datos:** Se comprobó la integridad de los registros tras simular ingresos de alimentos y entregas de raciones utilizando el script de datos de ejemplo, verificando el descuento correcto en inventario y la actualización de estadísticas.
+### Auditoría Funcional y Pruebas de Integración
+- **Seguridad en inicio de sesión y roles:** Se auditó el comportamiento de `login.py` comprobando la alternancia de visibilidad de contraseña y el temporizador de bloqueo tras tres intentos fallidos. Se verificó el aislamiento de privilegios para el perfil `TRABAJADOR`, asegurando que tanto en la interfaz como en la lógica interna (`permisos.py`) queden restringidos los módulos de `Usuarios`, `Reportes`, las compras y las bajas de beneficiarios.
+- **Validación de entradas y selectores de fecha:** Se realizaron pruebas de estrés en los campos con formato automático `DD/MM/AAAA` y el componente `tkcalendar` en Beneficiarios, Ingresos de alimentos, Raciones y Reportes, confirmando el bloqueo de fechas incoherentes, caracteres especiales y formatos numéricos inválidos.
+- **Fluidez en tablas y alertas del panel:** Se verificó la respuesta del desplazamiento vertical, horizontal y con rueda del ratón en las vistas principales, así como la correcta actualización en tiempo real de las tarjetas de ocupación y alertas de lotes próximos a vencer en el panel principal.
+- **Integridad de base de datos y reportes:** Se ejecutaron flujos completos de registro de ingresos, entrega de raciones con descuento FEFO y cálculo de estadísticas utilizando los datos de ejemplo, validando que el inventario y los promedios históricos reflejen los movimientos sin errores.
+- **Revisión de documentación y despliegue:** Se comprobó que las instrucciones de `README.md` y la estructura de carpetas (`base_de_datos/`, `Funciones/`, `Vistas/`) coincidan con los archivos actuales del repositorio para garantizar una instalación limpia.
