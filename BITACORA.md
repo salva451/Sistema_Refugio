@@ -216,3 +216,13 @@ Los permisos y validaciones ahora se aplican en la lógica, no solo en pantalla.
 - **Verificación:** Los módulos modificados compilan; las salidas de Reportes, las consultas de Donantes y el mapeo de roles se compararon con su comportamiento anterior mediante datos simulados.
 - **Limpieza:** Se eliminó `Vistas/comedores.py`, que estaba vacío y no tenía imports ni referencias en el código.
 - **Rediseño** Se rediseño la pantalla de login en dos columnas con el logo de REMAR y se agrego una opcion para poder ver y ocultar la contraseña.
+
+---
+
+## 11 de Diciembre de 2026 - Revisión integral de flujos, permisos y consistencia de interfaz
+
+### Pruebas Funcionales y Control de Calidad
+- **Flujo de inicio de sesión y roles:** Se verificó el funcionamiento del nuevo diseño de `login.py` (opción de mostrar/ocultar contraseña) y se comprobó el correcto bloqueo tras tres intentos fallidos. Se validó que el rol `TRABAJADOR` tenga ocultas y bloqueadas las acciones exclusivas de administrador (`Usuarios`, `Reportes`, retiro de beneficiarios y compras).
+- **Revisión de formularios y calendarios:** Se probaron los selectores de fecha (`tkcalendar`) y el formato automático `DD/MM/AAAA` en Beneficiarios, Ingresos de alimentos, Raciones y Reportes, confirmando el rechazo de fechas inválidas y caracteres no permitidos.
+- **Navegación y desplazamiento en tablas:** Se revisó el funcionamiento de las barras verticales, horizontales y el desplazamiento con rueda del ratón en todas las vistas principales, verificando la correcta visualización de las alertas de vencimiento en el panel principal.
+- **Consistencia de datos:** Se comprobó la integridad de los registros tras simular ingresos de alimentos y entregas de raciones utilizando el script de datos de ejemplo, verificando el descuento correcto en inventario y la actualización de estadísticas.
