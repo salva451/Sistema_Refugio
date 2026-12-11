@@ -706,91 +706,91 @@ INSERT INTO ocupaciones (codigo,id_cama,id_beneficiario,fecha_ingreso,fecha_sali
 SELECT 'O-00026',ca.id_cama,b.id_beneficiario,'2026-11-29 09:00:00','2026-12-01 16:00:00' FROM camas ca JOIN beneficiarios b ON b.codigo='B-0026'
 WHERE ca.codigo='C-103-04' AND NOT EXISTS (SELECT 1 FROM ocupaciones WHERE codigo='O-00026');
 
--- 9. RACIONES: 28 registros, cuatro comidas diarias del 04 al 10 de diciembre de 2026.
+-- 9. RACIONES: 28 registros, cuatro comidas diarias del 05 al 11 de diciembre de 2026.
 -- Se registran 17 alojados por comida; desayuno y almuerzo incluyen externos anonimos de acuerdo con el ejemplo.
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0001',c.id_comedor,'2026-12-04','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0001',c.id_comedor,'2026-12-05','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0001');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0002',c.id_comedor,'2026-12-04','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0002',c.id_comedor,'2026-12-05','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0002');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0003',c.id_comedor,'2026-12-04','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0003',c.id_comedor,'2026-12-05','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0003');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0004',c.id_comedor,'2026-12-04','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0004',c.id_comedor,'2026-12-05','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0004');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0005',c.id_comedor,'2026-12-05','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0005',c.id_comedor,'2026-12-06','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0005');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0006',c.id_comedor,'2026-12-05','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0006',c.id_comedor,'2026-12-06','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0006');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0007',c.id_comedor,'2026-12-05','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0007',c.id_comedor,'2026-12-06','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0007');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0008',c.id_comedor,'2026-12-05','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0008',c.id_comedor,'2026-12-06','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0008');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0009',c.id_comedor,'2026-12-06','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0009',c.id_comedor,'2026-12-07','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0009');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0010',c.id_comedor,'2026-12-06','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0010',c.id_comedor,'2026-12-07','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0010');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0011',c.id_comedor,'2026-12-06','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0011',c.id_comedor,'2026-12-07','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0011');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0012',c.id_comedor,'2026-12-06','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0012',c.id_comedor,'2026-12-07','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0012');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0013',c.id_comedor,'2026-12-07','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0013',c.id_comedor,'2026-12-08','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0013');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0014',c.id_comedor,'2026-12-07','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0014',c.id_comedor,'2026-12-08','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0014');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0015',c.id_comedor,'2026-12-07','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0015',c.id_comedor,'2026-12-08','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0015');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0016',c.id_comedor,'2026-12-07','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0016',c.id_comedor,'2026-12-08','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0016');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0017',c.id_comedor,'2026-12-08','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0017',c.id_comedor,'2026-12-09','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0017');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0018',c.id_comedor,'2026-12-08','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0018',c.id_comedor,'2026-12-09','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0018');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0019',c.id_comedor,'2026-12-08','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0019',c.id_comedor,'2026-12-09','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0019');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0020',c.id_comedor,'2026-12-08','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0020',c.id_comedor,'2026-12-09','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0020');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0021',c.id_comedor,'2026-12-09','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0021',c.id_comedor,'2026-12-10','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0021');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0022',c.id_comedor,'2026-12-09','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0022',c.id_comedor,'2026-12-10','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0022');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0023',c.id_comedor,'2026-12-09','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0023',c.id_comedor,'2026-12-10','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0023');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0024',c.id_comedor,'2026-12-09','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0024',c.id_comedor,'2026-12-10','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0024');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0025',c.id_comedor,'2026-12-10','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0025',c.id_comedor,'2026-12-11','DESAYUNO',44,17,27,'Desayuno (17 alojados + 27 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0025');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0026',c.id_comedor,'2026-12-10','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0026',c.id_comedor,'2026-12-11','ALMUERZO',48,17,31,'Almuerzo (17 alojados + 31 externos)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0026');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0027',c.id_comedor,'2026-12-10','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0027',c.id_comedor,'2026-12-11','TE',17,17,0,'Te (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0027');
 INSERT INTO raciones (codigo,id_comedor,fecha_entrega,tipo_comida,cantidad,cantidad_alojados,cantidad_externos,observaciones)
-SELECT 'RAC-0028',c.id_comedor,'2026-12-10','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
+SELECT 'RAC-0028',c.id_comedor,'2026-12-11','CENA',17,17,0,'Cena (17 alojados)' FROM comedores c WHERE c.codigo='COM-001'
 AND NOT EXISTS (SELECT 1 FROM raciones WHERE codigo='RAC-0028');
 
 -- 10. DETALLE_RACIONES: alimentos/lotes utilizados en cada comida.

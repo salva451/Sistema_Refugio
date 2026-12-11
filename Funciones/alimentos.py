@@ -4,7 +4,7 @@ from Funciones.utilidades import ErrorNegocio, bd, siguiente_codigo
 from Funciones.validaciones import clave_texto, limpiar_texto, validar_cantidad
 
 UNIDADES = ("kg", "litros", "unidades")
-CATEGORIAS = ("Cereales", "Lácteos", "Carnes", "Verduras y frutas", "Legumbres",
+CATEGORIAS = ("Cereales", "Lácteos", "Carnes", "Legumbres",
               "Panadería", "Bebidas", "Otros", "Aceites", "Condimentos", "Conservas",
               "Endulzantes", "Frutas", "Infusiones", "Panificados", "Proteínas",
               "Tubérculos", "Verduras")
@@ -13,6 +13,8 @@ CATEGORIAS = ("Cereales", "Lácteos", "Carnes", "Verduras y frutas", "Legumbres"
 def normalizar_categoria(texto):
     """Evita categorias duplicadas por tildes, mayusculas o espacios ('lacteos ', 'LÁCTEOS' -> 'Lácteos')."""
     clave = clave_texto(texto)
+    if clave == clave_texto("Verduras y frutas"):
+        return "Frutas"
     for categoria in CATEGORIAS:
         if clave_texto(categoria) == clave:
             return categoria

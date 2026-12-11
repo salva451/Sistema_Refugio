@@ -12,7 +12,7 @@ except ImportError:
     DB_CONFIG = {
         "host": "localhost",
         "user": "root",
-        "password": "loschicolac123",
+        "password": "",
         "database": "albergue_solidario",
     }
 

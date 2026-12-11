@@ -206,6 +206,7 @@ Los permisos y validaciones ahora se aplican en la lógica, no solo en pantalla.
 - **Días de estadía (`Funciones/reportes.py`):** Los días mostrados por estancia ahora son días completos, sin decimales; el promedio histórico conserva el cálculo basado en la duración exacta, pero se presenta redondeado a un día completo.
 - **Indicadores y gráficas (`Funciones/reportes.py`, `Vistas/reportes.py`):** La estadía promedio se presenta redondeada a días completos. Se mejoró la diferenciación visual: las series múltiples usan colores distintos (incluido naranja suave) y, cuando hay una sola serie de barras, cada categoría recibe su propio color de la paleta.
 - **Panel principal (`Vistas/principal.py`):** Se amplió el alto visible de la lista de alimentos por vencer, se hizo más ancha su barra vertical mediante un estilo `ttk` compatible y se habilitó el desplazamiento con la rueda del ratón al pasar sobre las filas.
+- **Categorías de alimentos (`Funciones/alimentos.py`):** Se quitó “Verduras y frutas” de las opciones para evitar duplicidad con “Frutas” y se normalizan los registros con el nombre anterior como “Frutas”.
 
 ---
 
